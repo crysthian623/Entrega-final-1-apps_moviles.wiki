@@ -1,4 +1,4 @@
-REQUERIMIENTOS NO FUNCIONALES
+|REQUERIMIENTOS NO FUNCIONALES|||
 |-|-|-|
 |RNF01| Rendimiento | La aplicación debe cargar en menos de 3 segundos|
 |RNF02| Usabilidad | Interfaz intuitiva siguiendo Material Design|
