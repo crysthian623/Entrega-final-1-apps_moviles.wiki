@@ -1,0 +1,1 @@
+Link del Mockup: https://www.figma.com/design/fholxNHgpX87565QLq17lb/Prototipo-de-App-Notas?node-id=0-1&t=uOaF4D0ipicyu2Wo-1
